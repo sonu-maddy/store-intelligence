@@ -1,0 +1,44 @@
+# Dataset files - do not commit (per contest rules)
+data/clips/
+*.mp4
+*.avi
+*.mov
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Database
+*.db
+*.db-wal
+*.db-shm
+
+# Docker volumes
+db_data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
